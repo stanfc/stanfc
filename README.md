@@ -4,36 +4,53 @@
 
 **Computer Vision Research · AI Engineering · Software Development**
 
-M.S. student in Computer Science @ National Taiwan University
+M.S. student in Computer Science and Information Engineering @ National Taiwan University
 
-[![Personal Website](https://img.shields.io/badge/Personal_Website-Visit-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://stanfc.github.io/stanleychen-profile)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://stanfc.github.io/stanleychen-profile)
 
 </div>
 
-## About me
+## Research
 
-I'm a graduate student at NTU's TRAI Lab, exploring how vision models can adapt to changing environments. I also work on applied generative AI, building systems that connect machine learning research with real-world applications.
+**Graduate Researcher · TRAI Lab, National Taiwan University**
 
-- **Research:** Open-vocabulary semantic segmentation, vision-language models, continual test-time adaptation.
-- **Engineering:** AI agents, retrieval-augmented generation, backend APIs, and ML evaluation.
-- **Education:** M.S. and B.S. in Computer Science and Information Engineering, National Taiwan University (M.S. in progress).
+I study how vision models can adapt to changing environments without sacrificing reliability, with a focus on:
 
-## Selected projects
+- Open-vocabulary semantic segmentation
+- Continual test-time adaptation and distribution shifts
+- Vision-language models and robust visual recognition
 
-| Project | What it does |
-| :--- | :--- |
-| [IspBirntg](https://github.com/stanfc/IspBirntg) | A locally hosted document QA application with PDF processing, retrieval, and LLM integration. |
-| [Personal Portfolio](https://stanfc.github.io/stanleychen-profile) · [Source](https://github.com/stanfc/stanleychen-profile) | A bilingual, interactive portfolio with React and automated deployment through GitHub Actions. |
+## Engineering experience
+
+**Generative AI Engineer Intern · MaiAgent**
+
+- Develop AI agent capabilities, including tool integrations, browser automation, code execution, and multi-agent workflows.
+- Build document retrieval and RAG pipelines, model integrations, and evaluation workflows.
+- Implement backend services and APIs using Django REST Framework, PostgreSQL, Redis, and Celery.
+- Contribute to testing, CI, and containerized development workflows.
 
 ## Technical toolkit
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python, C++, JavaScript, TypeScript |
-| Machine learning | PyTorch, computer vision, vision-language models |
-| AI applications | RAG, LLM agents, MCP, evaluation |
-| Backend & infrastructure | Django REST Framework, PostgreSQL, Redis, Celery, Docker |
-| Frontend & tooling | React, Git, GitHub Actions, pytest |
+**Machine learning & AI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Backend & infrastructure**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**Development & tooling**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 ---
 
